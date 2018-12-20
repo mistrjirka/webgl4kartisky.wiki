@@ -1,4 +1,5 @@
 ##  createSprite
+* type: method of KartiskyGL
 * num. of arguments: 1
 * argument type: array of objects
 * argument structure: ISprite_create
