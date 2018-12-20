@@ -4,7 +4,7 @@
 * argument structure: ISprite_create
 * return type: array of objects
 * return structure: Phaser.Sprite[]
-### description:
+### Description:
 Creates sprites on specific coordinates and returns their value. Also sprite is saved in KartiskyGL.sprites in format
 `{
 sprite: Phaser.Sprite;
